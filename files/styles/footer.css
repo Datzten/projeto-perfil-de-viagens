@@ -1,0 +1,16 @@
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items:  center;
+    height: 72px;
+    color: var(--text-color-secondary);
+    font: 14px/150% var(--font-family);
+}
+
+.links {
+    display: flex;
+    gap: 24px;
+}
+
+
+
